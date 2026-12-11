@@ -4,7 +4,7 @@ describe('taskService chained operations (subtask-9-1)', () => {
     beforeEach(async () => {
         // The in-memory collection is module-local, so every scenario gets a new store.
         vi.resetModules();
-        service = (await import('./taskService'));
+        service = (await import('./taskService.ts'));
     });
     it('GENERATED_TEST_CASE: subtask-9-1-chain-success | completes, renames, and deletes the task created by its returned ID', () => {
         const created = service.createTask('write tests');
