@@ -1,1 +1,1 @@
-{"root":["./vite.config.ts","./src/App.tsx","./src/main.tsx","./src/taskService.subtask_3_1.test.ts","./src/taskService.subtask_3_2.test.ts","./src/taskService.ts"],"errors":true,"version":"5.9.3"}
+{"root":["./vite.config.ts","./src/App.tsx","./src/main.tsx","./src/taskService.ts"],"version":"5.9.3"}
