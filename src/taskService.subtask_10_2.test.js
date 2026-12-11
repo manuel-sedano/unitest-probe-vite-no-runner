@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { createTask } from './taskService';
+import { createTask } from './taskService.ts';
 describe('taskService createTask (subtask-10-2)', () => {
     it('task-10-2-01: creates a task with its supplied title and default completion state', () => {
         const title = 'Buy groceries';
